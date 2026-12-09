@@ -11,6 +11,8 @@ include = ["bin/**"]
 [tool.poetry.dependencies]
 python = ">=3.10"
 bio = "^1.5.9"
+biopython = "<1.86"
+six = "^1.16.0"
 multiprocess = "^0.70.15"
 pandas = "^2.1.1"
 psutil = "^5.9.5"
