@@ -9,6 +9,8 @@ setup(
     include_package_data=True,
     install_requires=[
         "bio==1.5.9",
+        "biopython<1.86",
+        "six",
         "multiprocess==0.70.15",
         "pandas==2.1.1",
         "psutil==5.9.5",
